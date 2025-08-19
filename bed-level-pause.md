@@ -1,0 +1,2 @@
+if your print "pauses" after the bed leveling, it's likely waiting for the build plate to reach the RIGHT temp before continuing
+bed level happens at 60, while plate side B prints at 40... you need to wait for it to cool down (and there's no bed cooling fan, so it'll take a while)
